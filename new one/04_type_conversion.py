@@ -1,6 +1,0 @@
-integer_text = input("Enter an integer string: ")
-float_text = input("Enter a float string: ")
-number = int(input("Enter an integer to convert to string: "))
-print("Integer:", int(integer_text))
-print("Float:", float(float_text))
-print("String:", str(number))
