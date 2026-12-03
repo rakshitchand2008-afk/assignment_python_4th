@@ -1,0 +1,8 @@
+number = float(input("Enter a number: "))
+print("Absolute value:", abs(number))
+number2 = float(input("Enter a decimal number to round: "))
+digits = int(input("Enter decimal places: "))
+print("Rounded value:", round(number2, digits))
+base = float(input("Enter base: "))
+exponent = float(input("Enter exponent: "))
+print("Power:", pow(base, exponent))
