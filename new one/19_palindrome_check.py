@@ -1,0 +1,6 @@
+def is_palindrome(text):
+    cleaned = text.replace(" ", "").lower()
+    return cleaned == cleaned[::-1]
+
+text = input("Enter a string: ")
+print("Palindrome:", is_palindrome(text))
